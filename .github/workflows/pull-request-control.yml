@@ -1,0 +1,14 @@
+name: pull_request (control)
+
+# Control: the default rule never blocks pull_request, so this run proves the fork PR's events arrived.
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "pull_request ran"
